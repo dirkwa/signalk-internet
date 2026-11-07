@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - **A failed history request says why (#6).** The Signal K server answers 400 for any history provider failure, including a provider that cannot reach its database, and the web app showed only `History API returned 400 (Bad Request)`. It now adds the reason the server gives, so a database that is down no longer looks like a malformed request.
+- **The pulldowns in the web app are readable again (#5).** The override and history-window options opened as white text on the browser's white list. The page now asks the browser for dark controls, and the options use the panel background.
 
 ## [0.8.0] - 2026-10-28
 
